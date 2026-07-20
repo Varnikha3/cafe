@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coach Bags</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#fff;
+    padding:20px;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+}
+
+.nav-btn{
+    background:#ff008c;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+/* PRODUCT SECTION */
+
+.product-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    margin-top:40px;
+}
+
+/* LEFT SIDEBAR */
+
+.thumbnails{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.thumb{
+    width:90px;
+    height:90px;
+    border-radius:15px;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.thumb img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.red{
+    background:#d83a3a;
+}
+
+.green{
+    background:#b7d83d;
+}
+
+.gray{
+    background:#f2f2f2;
+}
+
+.blue{
+    background:#eaf6ff;
+}
+
+/* MAIN IMAGE */
+
+.main-image{
+    position:relative;
+}
+
+.main-image img{
+    width:420px;
+    height:550px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* DETAILS */
+
+.details{
+    max-width:350px;
+}
+
+.tag{
+    display:inline-block;
+    background:#fff1e6;
+    color:#ff7b00;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.reorder{
+    color:#c700ff;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.brand{
+    font-size:38px;
+    margin-top:10px;
+}
+
+.product-name{
+    margin-top:10px;
+    color:#666;
+    font-size:18px;
+}
+
+.rating{
+    margin-top:15px;
+}
+
+.price{
+    font-size:40px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+.tax{
+    color:gray;
+    margin-top:5px;
+}
+
+.size-title{
+    margin-top:25px;
+    margin-bottom:15px;
+}
+
+.size-box{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.model{
+    border:2px solid #ff008c;
+    padding:10px 15px;
+    border-radius:10px;
+    font-size:14px;
+}
+
+.add-btn{
+    margin-top:25px;
+    background:#ff008c;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* FEATURES */
+
+.info{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    margin-top:60px;
+    border-top:1px solid #ddd;
+    padding-top:30px;
+}
+
+.box{
+    font-size:18px;
+}
+
+/* BOTTOM IMAGE */
+
+.bag{
+    width:50%;
+    margin:10px auto;
+}
+
+.bag img{
+    width:100%;
+    border-radius:20px;
+    height:450px;
+    object-fit:cover;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">COACH BAGS</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button class="nav-btn">Shop Now</button>
+
+</nav>
+
+<section class="product-section">
+
+    <!-- LEFT SIDE IMAGES -->
+
+    <div class="thumbnails">
+
+        <div class="thumb red">
+            <img src="c:\Users\vkvar\Downloads\download (5).jpg">
+        </div>
+
+        <div class="thumb green">
+            <img src="c:\Users\vkvar\Downloads\Cherry Bag Charm on Coach Mini Bag 🍒.jpg">
+        </div>
+
+        <div class="thumb gray">
+            <img src="c:\Users\vkvar\Downloads\Teri shoulder bag.jpg">
+        </div>
+
+        <div class="thumb blue">
+            <img src="c:\Users\vkvar\Downloads\download (5).jpg">
+        </div>
+
+    </div>
+
+    <!-- MAIN BAG IMAGE -->
+
+    <div class="main-image">
+        <img src="c:\Users\vkvar\Downloads\Teri shoulder bag.jpg">
+    </div>
+
+    <!-- PRODUCT DETAILS -->
+
+    <div class="details">
+
+        <div class="tag">👍 BESTSELLER</div>
+
+        <p class="reorder">MOST REORDERED</p>
+
+        <h1 class="brand">Stylish Bag</h1>
+
+        <p class="product-name">
+            Carry fashion in every step.
+        </p>
+
+        <p class="rating">
+            ⭐⭐⭐⭐⭐ 4.9/5 (14,580 Reviews)
+        </p>
+
+        <p class="price">₹25,000</p>
+
+        <p class="tax">Inclusive of all taxes</p>
+
+        <h3 class="size-title">Bag Types</h3>
+
+        <div class="size-box">
+            <div class="model">College Backpack</div>
+            <div class="model">Women's Backpack</div>
+            <div class="model">Hand Bag</div>
+            <div class="model">Leather Bag</div>
+        </div>
+
+        <button class="add-btn">
+            Add To Bag
+        </button>
+
+    </div>
+
+</section>
+
+<div class="info">
+
+    <div class="box">✔️ Hot Sales</div>
+
+    <div class="box">🚚 Free Delivery</div>
+
+    <div class="box">↩️ Easy Returns</div>
+
+</div>
+
+<section class="bag">
+    <img src="c:\Users\vkvar\Downloads\download (4).jpg">
+</section>
+
+</body>
+</html>

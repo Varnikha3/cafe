@@ -1,0 +1,299 @@
+<<!DOCTYPE html>
+<html>
+<head>
+    <title>GlowSkin Product</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:white;
+            display:flex;
+            justify-content:center;
+            padding:40px;
+        }
+
+        .container{
+            width:900px;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .tag{
+            display:inline-block;
+            background:#fff1e6;
+            color:#ff7b00;
+            padding:8px 15px;
+            border-radius:20px;
+            font-weight:bold;
+            margin-bottom:20px;
+        }
+
+        .product-section{
+            display:flex;
+            gap:30px;
+        }
+
+        .thumbnails{
+            display:flex;
+            flex-direction:column;
+            gap:10px;
+        }
+
+        .thumbnails img{
+            width:65px;
+            height:65px;
+            border:1px solid #ddd;
+            border-radius:8px;
+            object-fit:cover;
+        }
+
+        .main-image img{
+            width:300px;
+            position: relative;
+            animation: slide 4s infinite;
+            transform: rotate(-10deg);
+            height:350px;
+            object-fit:cover;
+        }
+
+        .details{
+            flex:1;
+        }
+
+        .reorder{
+            color:#c700ff;
+            font-size:14px;
+            font-weight:bold;
+            letter-spacing:2px;
+        }
+
+        .brand{
+            font-size:30px;
+            margin-top:10px;
+        }
+
+        .product-name{
+            font-size:18px;
+            color:#555;
+            margin-top:8px;
+        }
+
+        .rating{
+            margin-top:15px;
+            font-size:16px;
+        }
+
+        .price{
+            font-size:34px;
+            font-weight:bold;
+            margin-top:20px;
+        }
+
+        .tax{
+            color:gray;
+            margin-top:5px;
+        }
+
+        .size-title{
+            margin-top:25px;
+            margin-bottom:10px;
+        }
+
+        .size-box{
+            display:flex;
+            gap:10px;
+        }
+
+        .size{
+            padding:12px 20px;
+            border:2px solid #ff4fa0;
+            border-radius:10px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        .add-btn{
+            margin-top:20px;
+            background:#ff008c;
+            color:white;
+            border:none;
+            padding:12px 35px;
+            border-radius:30px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        .info{
+            margin-top:30px;
+            display:flex;
+            justify-content:space-between;
+            padding-top:20px;
+            border-top:1px solid #ddd;
+        }
+
+        .box{
+            text-align:center;
+            color:#555;
+        }
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:20px 100px;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:black;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#555;
+}
+
+.nav-btn{
+    background:#ff008c;
+    color:white;
+    border:none;
+    padding:5px 10px;
+    border-radius:2px;
+    cursor:pointer;
+    display: flex;
+    gap: 20px
+}
+.bag {
+    width: 50%;
+    max-width: 1200px;
+    margin:  auto;
+    border-radius: 25px;
+    overflow: hidden;
+    
+}
+
+.bag img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<div >
+    <nav class="navbar">
+    <div class="logo">COACH BAGS</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button class="nav-btn">Shop Now</button>
+</nav><BR>
+
+    <div class="tag">👍 BESTSELLER</div>
+
+    <div class="product-section">
+
+        <div class="thumbnails">
+            <img src="c:\Users\vkvar\Downloads\download (5).jpg">
+            <img src="c:\Users\vkvar\Downloads\Red Coach Bag.jpg">
+            <img src="c:\Users\vkvar\Downloads\download (4).jpg">
+        </div>
+
+        <div class="main-image">
+            <img src="c:\Users\vkvar\Downloads\Cherry Bag Charm on Coach Mini Bag 🍒.jpg">
+            
+            
+        </div>
+
+        <div class="details">
+
+            <p class="reorder">MOST REORDERED</p>
+
+            <h2 class="brand">stylish</h2>
+
+            <p class="product-name">
+                carry fashsion in every step
+            </p>
+
+            <p class="rating">
+                ⭐⭐⭐⭐⭐ 4.9/5 (14,5780 Reviews)
+            </p>
+
+            <p class="price">₹25000</p>
+
+            <p class="tax">Inclusive of all taxes</p>
+
+            <h3 class="size-title">Select Size</h3>
+
+            <div class="size-box">
+                <div class="model">college bagpack bag</div>
+                <div class="model">women bagpack bag</div>
+            <div class="model">hand held bag</div>
+            <div class="model">leather bag</div>
+            
+
+            <button class="add-btn">
+                Add to Bag
+            </button>
+
+        </div>
+
+    </div><br><br>
+
+    <div class="info">
+
+        <div class="box">
+            ✔️ hot sales
+        </div>
+
+        <div class="box">
+            🚚 Free Delivery
+        </div>
+
+        <div class="box">
+            ↩️ Easy Returns
+        </div><br><br><br>
+        <br><section class="bag">
+           <img src="c:\Users\vkvar\Downloads\Teri shoulder bag.jpg">
+           
+        </section>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

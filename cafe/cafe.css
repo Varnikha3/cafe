@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>WATCH STORE</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    border-bottom: 1px solid #ddd;
+}
+
+nav a{
+    text-decoration: none;
+    margin: 0 15px;
+    color: black;
+}
+
+.container{
+    display: flex;
+    padding: 40px;
+}
+
+.image img{
+    width: 500px;
+    border-radius: 10px;
+}
+
+.details{
+    margin-left: 50px;
+}
+
+.price{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.old-price{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.colors span{
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.red{background:red;}
+.black{background:black;}
+.blue{background:blue;}
+.green{background:green;}
+
+button{
+    padding: 12px 30px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.cart{
+    background:black;
+    color:white;
+    border:none;
+}
+
+.wishlist{
+    background:white;
+    border:1px solid black;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h2>STYLISH.</h2>
+
+    <nav>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Limited</a>
+        <a href="#">Studio</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="image">
+        <img src="watch.jpg" alt="Shoe">
+    </div>
+
+    <div class="details">
+
+        <h4>WATCH PERFORMANCE</h4>
+
+        <h1>Watches<br>Super-Sonic X</h1>
+
+        <p>⭐⭐⭐⭐⭐ (3000 Reviews)</p>
+
+        <p class="price">
+            $480.00
+            <span class="old-price">$225.00</span>
+        </p>
+
+        <h4>Select Color</h4>
+
+        <div class="colors">
+            <span class="red"></span>
+            <span class="black"></span>
+            <span class="blue"></span>
+            <span class="green"></span>
+        </div>
+
+        <h4>Select Size</h4>
+
+        <button>8</button>
+        <button>9</button>
+        <button>10</button>
+        <button>11</button>
+
+        <br>
+
+        <button class="cart">Add to Cart</button>
+        <button class="wishlist">Wishlist</button>
+
+    </div>
+
+</div>
+    <center><img src="next.jpg" width="700" height="400"></center>
+</body>
+</html>
+```
